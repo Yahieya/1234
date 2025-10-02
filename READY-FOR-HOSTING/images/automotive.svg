@@ -1,0 +1,11 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <rect x="80" y="140" width="240" height="80" rx="12" fill="#475569" stroke="#334155" stroke-width="2"/>
+  <path d="M100 140 L120 100 L280 100 L300 140" fill="#64748b"/>
+  <circle cx="130" cy="220" r="20" fill="#1e293b"/>
+  <circle cx="270" cy="220" r="20" fill="#1e293b"/>
+  <circle cx="130" cy="220" r="12" fill="#94a3b8"/>
+  <circle cx="270" cy="220" r="12" fill="#94a3b8"/>
+  <rect x="140" y="120" width="120" height="40" rx="4" fill="#cbd5e1"/>
+  <text x="200" y="270" text-anchor="middle" fill="#1e293b" font-family="Arial, sans-serif" font-size="14">سيارات</text>
+</svg>

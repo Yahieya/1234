@@ -1,0 +1,19 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#e2e8f0"/>
+  <rect x="1" y="1" width="398" height="298" stroke="#cbd5e1" stroke-width="2" fill="none"/>
+  
+  <!-- Image icon -->
+  <g transform="translate(175, 125)">
+    <rect x="0" y="0" width="50" height="40" rx="4" fill="#94a3b8"/>
+    <circle cx="15" cy="15" r="5" fill="#64748b"/>
+    <path d="M5 30 L20 20 L30 25 L45 15 L45 35 L5 35 Z" fill="#64748b"/>
+  </g>
+  
+  <!-- Text -->
+  <text x="200" y="190" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif" font-size="16" font-weight="500">
+    لا توجد صورة
+  </text>
+  <text x="200" y="210" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif" font-size="12">
+    No Image Available
+  </text>
+</svg>

@@ -1,0 +1,8 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#fef3c7"/>
+  <path d="M150 80 L170 60 L230 60 L250 80 L250 120 L220 120 L220 240 L180 240 L180 120 L150 120 Z" fill="#f59e0b" stroke="#d97706" stroke-width="2"/>
+  <circle cx="200" cy="50" r="15" fill="#fbbf24"/>
+  <rect x="180" y="120" width="40" height="120" fill="#f59e0b"/>
+  <path d="M160 140 Q180 130 200 140 Q220 130 240 140 L240 160 Q220 150 200 160 Q180 150 160 160 Z" fill="#fbbf24"/>
+  <text x="200" y="270" text-anchor="middle" fill="#92400e" font-family="Arial, sans-serif" font-size="16">أزياء</text>
+</svg>
